@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute turi būti taip arba ne.'
   distinct: ':attribute laukas turi pasikartojančią vertę.'
   exists: 'pasirinktas :attribute yra neteisingas.'
+  file_too_large: ':attribute yra perdidelis.'
+  file_upload_failed: ':attribute nepavyko įkelti.'
   filled: ':attribute yra privalomas.'
   in: 'pasirinktas :attribute yra neteisingas.'
   not_in: 'pasirinktas :attribute yra neteisingas.'
